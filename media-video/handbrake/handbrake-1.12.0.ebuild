@@ -45,7 +45,7 @@ RDEPEND="
 	media-libs/libsamplerate
 	media-libs/libtheora
 	media-libs/libvorbis
-	>=media-libs/libvpx-1.16.0:=
+	>=media-libs/libvpx-1.17.0:=
 	media-libs/opus
 	media-libs/speex
 	media-libs/x264:=
@@ -75,7 +75,7 @@ RDEPEND="
 		x11-libs/libnotify
 		x11-libs/pango
 	)
-	x265? ( >=media-libs/x265-3.2:0=[10bit,12bit,numa?] )
+	x265? ( >=media-libs/x265-4.4:0=[10bit,12bit,numa?] )
 	"
 
 DEPEND="${RDEPEND}
