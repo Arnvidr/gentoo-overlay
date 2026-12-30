@@ -24,7 +24,7 @@ src_install() {
 
 	cp -r . "${ED}" || die
 
-	dosym -r "/opt/iBroadcast/${PN}" "/usr/bin/${PN}"
+	dosym -r "/opt/iBroadcast/${PN}.bin" "/usr/bin/${PN}"
 }
 
 pkg_postinst() {
